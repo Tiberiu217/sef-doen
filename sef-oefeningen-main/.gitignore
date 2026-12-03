@@ -1,0 +1,17 @@
+# Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Systeembestanden
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Geheimen: nooit in Git
+.env
+.venv/
